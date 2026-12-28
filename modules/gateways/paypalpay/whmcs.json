@@ -1,0 +1,23 @@
+{
+  "schema": "1.0",
+  "type": "whmcs-gateways",
+  "name": "paypalpay",
+  "license": "mit",
+  "category": "payments",
+  "description": {
+    "name": "PayPal",
+    "tagline": "Accept PayPal payments with PayPal Checkout (Orders v2).",
+    "short": "Accept PayPal payments with PayPal Checkout (Orders v2).",
+    "long": "PayPal Orders v2 redirect and capture. The capture status and amount are verified with the PayPal API before the invoice is marked paid."
+  },
+  "support": {
+    "homepage": "https://www.paypal.com/",
+    "docs_url": "https://developer.paypal.com/docs/api/orders/v2/"
+  },
+  "authors": [
+    {
+      "name": "Hostgrow",
+      "homepage": "https://hostgrow.in/"
+    }
+  ]
+}
